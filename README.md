@@ -1,0 +1,1 @@
+# foodintel-privacy-policy
